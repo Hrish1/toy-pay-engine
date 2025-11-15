@@ -1,0 +1,16 @@
+[package]
+name = "toy-pay-engine"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "toy_pay_engine"
+path = "src/lib.rs"
+
+[[bin]]
+name = "toy-pay-engine"
+path = "src/main.rs"
+
+[dependencies]
+csv = "1"
+serde = { version = "1", features = ["derive"] }
